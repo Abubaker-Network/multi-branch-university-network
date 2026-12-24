@@ -1,2 +1,21 @@
-# multi-branch-university-network
-Multi-branch university network in Cisco Packet Tracer: VLANs, HSRP, multi-area OSPF, NAT, GRE, DMZ and ACLs.
+# Multi-Branch University Network
+
+A Cisco Packet Tracer lab: headquarters, two branches and a DMZ.
+
+![Topology](topology.png)
+
+## What it includes
+- VLANs, 802.1Q trunks, LACP EtherChannel, Rapid PVST+
+- HSRP at headquarters
+- Multi-area OSPF
+- DHCP relay, DNS, PAT and static NAT
+- GRE backup tunnels (not encrypted)
+- DMZ web server, ACLs, SSH
+- Port Security, BPDU Guard, DHCP Snooping
+- NTP, Syslog, SNMP
+
+## Full report
+[University_Network_Report.pdf](University_Network_Report.pdf)
+
+## Limits
+IPv4 only. No IPsec. Lab environment.
