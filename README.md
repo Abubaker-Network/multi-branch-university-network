@@ -18,4 +18,6 @@ A Cisco Packet Tracer lab: headquarters, two branches and a DMZ.
 [University_Network_Report.pdf](University_Network_Report.pdf)
 
 ## Limits
-IPv4 only. No IPsec. Lab environment.
+
+IPv4 only. No IPsec. Lab environment {future work}.
+
